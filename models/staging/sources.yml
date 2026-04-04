@@ -1,0 +1,59 @@
+version: 2
+
+sources:
+
+  # ===========================================================================
+  # CareCloud - Clinical & Operational
+  # ===========================================================================
+  - name: carecloud
+    schema: dts__carecloud
+    tables:
+      - name: appointment
+        description: "Patient appointments including status, timing, and visit details"
+      - name: appointments_audit
+        description: "Audit log tracking changes to appointment records"
+      - name: charges
+        description: "Raw charge records from CareCloud including procedure and payer info"
+      - name: encounters
+        description: "Clinical encounters linking appointments to charges"
+      - name: patients
+        description: "Patient demographic and insurance information"
+      - name: doctor_vacation
+        description: "Raw vacation records per provider"
+
+  # ===========================================================================
+  # Paylocity - Staffing & HR
+  # ===========================================================================
+  - name: paylocity
+    schema: dts__paylocity
+    tables:
+      - name: punch_details
+        description: "Employee timecard and punch data from Paylocity"
+
+  # ===========================================================================
+  # Reporting Tables - Operational & Forecasting
+  # ===========================================================================
+  - name: reporting_tables
+    schema: dw__reporting_tables
+    tables:
+      - name: paylocity_employee_history
+        description: "Historical snapshots of employee job and status information"
+      - name: 8x8_clinic_ring_group_calls
+        description: "Call volume and answer metrics per clinic location"
+      - name: budget_2025_tracker
+        description: "Monthly forecast data by provider and location for 2025"
+
+  # ===========================================================================
+  # Reference Tables
+  # ===========================================================================
+  - name: reporting_tables_ref
+    schema: dw__reporting_tables_ref
+    tables:
+      - name: ref_provider
+        description: "Provider reference data including display name and specialty"
+      - name: ref_location
+        description: "Location reference data including region and category"
+      - name: ref_working_days
+        description: "Calendar reference with working days per week and month"
+      - name: ref_doctor_vacation_consolidated_vw
+        description: "Consolidated view of doctor vacation days per provider"
