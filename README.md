@@ -1,15 +1,58 @@
-Welcome to your new dbt project!
+# 📊 Physician Vacation Revenue Impact Analysis
 
-### Using the starter project
+## 🧠 Overview
+This project quantifies the financial impact of physician absences by transforming raw healthcare operational data into actionable financial metrics.  
 
-Try running the following commands:
-- dbt run
-- dbt test
+By modeling expected productivity and applying financial logic, the project estimates:
+- Lost charges (FFS)
+- Lost revenue
+- Lost physician compensation  
+
+The goal is to enable **data-driven decision-making** for both physicians and regional leadership when planning time off and managing revenue targets.
+
+---
+
+## ⚙️ Data Pipeline Architecture
+physician-revenue-impact/
+│
+├── data/
+│ ├── raw/
+│ ├── staging/
+│ └── final/
+│
+├── sql/
+│ ├── 01_staging/
+│ ├── 02_transformations/
+│ ├── 03_analytics/
+│ └── 04_final/
+│
+├── notebooks/
+├── src/
+├── dashboard/
+├── docs/
+└── README.md
 
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+---
+
+## 💡 Business Impact
+- Provides **physicians** visibility into compensation impact of time off  
+- Enables **regional directors** to quantify revenue loss per absence  
+- Supports **proactive scheduling and resource allocation**  
+- Bridges the gap between **operational data and financial decision-making**  
+
+---
+
+## 🔮 Future Improvements
+- Incorporate seasonal trends and predictive forecasting  
+- Create an interactive dashboard (Power BI / Tableau)  
+- Automate pipeline with scheduling tools (Airflow / dbt)  
+
+---
+
+## 👤 Author
+**Eduardo Cervantes Alarcón**  
+Data Analyst | SQL | Python | Healthcare Analytics  
+
+- [LinkedIn](https://www.linkedin.com/)  
+- [GitHub](https://github.com/eduardocervantes462050/)
