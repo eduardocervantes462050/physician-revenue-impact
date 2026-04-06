@@ -14,7 +14,7 @@ FROM {{ ref('stg_carecloud__charges_combined_carecloud_focus') }}
 WHERE
     date_of_service >= '2024-01-01'
     AND date_of_service <  '2025-05-30'
-    AND procedure_grouping    = 'CPT'
+    AND procedure_grouping IN ('Office Visit', 'Diagnostics')
     AND insurance_policy_type = 'FFS'
 GROUP BY
     1, 2

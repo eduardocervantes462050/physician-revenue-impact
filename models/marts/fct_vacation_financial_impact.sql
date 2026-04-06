@@ -1,3 +1,5 @@
+{{ config(materialized='table') }}
+
 SELECT
     v.provider_display_name                              AS provider_name,
     v.vacation_month,

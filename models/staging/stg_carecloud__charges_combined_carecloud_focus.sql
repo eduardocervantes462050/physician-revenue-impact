@@ -34,7 +34,7 @@ SELECT
     c.rev_type,
     c.charge_type,
     c.amount,
-    c.amount                    AS finance_expected,  -- placeholder, same as amount for now
+    c.amount*0.3                    AS finance_expected,  -- placeholder, same as amount for now
     NULL::DOUBLE PRECISION      AS avg_paid_2024,     -- placeholder for future calculation
     c.insurance_policy_type,
     c.payer_name,
